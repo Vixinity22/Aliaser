@@ -1,0 +1,20 @@
+
+.title{
+    background-color: aqua;
+    text-align: center;
+    height: 50px;
+    width: auto;
+    border-radius: 15px, 15px ,15px 15px;
+}
+
+.sidebar {
+    background-color: #313244;
+    right: 0;
+    height: 930px;
+    width: 200px;
+    border-radius: 15px;
+}
+
+.body {
+    background-color: #1e1e2e
+}
