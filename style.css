@@ -1,18 +1,30 @@
+/* For any reviewer out there, im sorry for how shit my code is*/
+/*Il def rework this later when i have the time, and prob watch some tuts again cause im rusty*/
+/* def make a better title design later on*/
 
 .title{
-    background-color: aqua;
+    color: #cdd6f4;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: xx-large;
+    font-weight: 600;
+    background-color: #11111b;
     text-align: center;
     height: 50px;
     width: auto;
-    border-radius: 15px, 15px ,15px 15px;
+    border-radius: 15px 15px 0px 0px;
 }
 
 .sidebar {
-    background-color: #313244;
+    background-color: #181825;
     right: 0;
     height: 930px;
     width: 200px;
     border-radius: 15px;
+}
+.sidebar-list{
+    background-color: aqua;
+    height: 930px;
+    width: 200px;
 }
 
 .body {
