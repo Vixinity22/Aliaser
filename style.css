@@ -1,9 +1,21 @@
+/* i aint gonna lie i did use a bit of ai for understanding css again*/
+/* used catpuccin mocha theme for color pallete */
+.logo{
+    text-align: center;
+    font-size: 40px;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: 700;
+    color: #cdd6f4;
+    background-color: #45475a;
+    height: 8vh;
+    border-radius: 15px 15px 0 0;
+}
 .sidebar {
-    background-color: aqua;
-    width: 100px;
-    height: 100px;
+    background-color: #313244;
+    height: 98vh;
+    width: 25vh;
+    border-radius: 15px;
 }
 .body {
-    display: flex;
     background-color: #1e1e2e;
 }
